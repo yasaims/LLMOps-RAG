@@ -43,7 +43,7 @@ jobs:
         run: uv export --no-dev --no-emit-project --frozen -o requirements.txt
 
       - name: Configure AWS credentials (apply)
-        uses: aws-actions/configure-aws-credentials@e1253824e5c10ff9df46874f81ed3ec929e19cfd # v6
+        uses: aws-actions/configure-aws-credentials@45666896f5d8e0f10ae255413f3a4cdd03bdc8f5 # v6
         with:
           role-to-assume: ${{ vars.AWS_ROLE_TF_APPLY }}
           aws-region: ${{ vars.AWS_REGION }}
@@ -78,7 +78,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
 
       - name: Configure AWS credentials (apply)
-        uses: aws-actions/configure-aws-credentials@e1253824e5c10ff9df46874f81ed3ec929e19cfd # v6
+        uses: aws-actions/configure-aws-credentials@45666896f5d8e0f10ae255413f3a4cdd03bdc8f5 # v6
         with:
           role-to-assume: ${{ vars.AWS_ROLE_TF_APPLY }}
           aws-region: ${{ vars.AWS_REGION }}
